@@ -1,0 +1,37 @@
+{
+  "blackhole": {
+    "sounds": [
+      "friendfx:blackhole"
+    ]
+  },
+  "stop": {
+    "sounds": [
+      "friendfx:stop"
+    ]
+  },
+  "jackpot": {
+    "sounds": [
+      "friendfx:jackpot"
+    ]
+  },
+  "charge": {
+    "sounds": [
+      "friendfx:charge"
+    ]
+  },
+  "boom": {
+    "sounds": [
+      "friendfx:boom"
+    ]
+  },
+  "leave": {
+    "sounds": [
+      "friendfx:leave"
+    ]
+  },
+  "cash": {
+    "sounds": [
+      "friendfx:cash"
+    ]
+  }
+}

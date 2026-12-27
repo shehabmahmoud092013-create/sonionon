@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "friendfx",
+  "version": "${version}",
+  "name": "Friend FX",
+  "environment": "client",
+  "entrypoints": { "client": ["friendfx.FriendFx"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": "*", "fabric-api": "*", "java": ">=21" }
+}
